@@ -1,7 +1,9 @@
 package service.impl;
 
 import javafx.collections.ObservableList;
+import model.dto.CartItemDTO;
 import model.dto.ItemDTO;
+import model.dto.Orders;
 import repository.ItemRepository;
 import repository.impl.ItemRepositoryImpl;
 import service.ItemService;
@@ -67,6 +69,21 @@ public class ItemServiceImpl implements ItemService {
 
         } catch (SQLException e) {
             throw new RuntimeException(e);
+        }
+    }
+
+    @Override
+    public void updateItemQuantity(Orders orders, ObservableList<CartItemDTO> cartItems) {
+        for (CartItemDTO cartItemDTO: cartItems){
+            try {
+                itemRepository.updateItemQuantity(
+                        cartItemDTO.getItemCode(),
+                        cartItemDTO.getQuantity()
+                );
+            }catch (Exception e){
+                throw new RuntimeException(e);
+            }
+
         }
     }
 }

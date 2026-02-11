@@ -15,5 +15,5 @@ public interface ItemRepository {
 
     ResultSet searchItem(String itemCode, String description) throws SQLException;
 
-    void updateStock(String itemCode, Integer qty);
+    void updateItemQuantity(String itemCode, int quantity);
 }

@@ -11,7 +11,7 @@ public class PlaceOrderServiceImpl implements PlaceOrderService {
 
     ItemService itemService = new ItemServiceImpl();
     CustomerService customerService = new CustomerServiceImpl();
-    OrderService OrderService = new OrderServiceImpl();
+    OrderService orderService = new OrderServiceImpl();
     OrderDetailsService orderDetailsService = new OrderDetailsServiceImpl();
 
     @Override
@@ -26,7 +26,8 @@ public class PlaceOrderServiceImpl implements PlaceOrderService {
 
     @Override
     public void placeOrder(Orders orders, ObservableList<CartItemDTO> cartItems) {
-        OrderService.addOrder(orders);
-        orderDetailsService.addOrderDetails(orders, cartItems);
+        orderService.placeOrder(orders,cartItems);
+        orderDetailsService.placeOrder(orders,cartItems);
+        itemService.updateItemQuantity(orders,cartItems);
     }
 }

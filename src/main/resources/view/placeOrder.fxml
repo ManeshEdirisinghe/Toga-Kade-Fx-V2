@@ -11,8 +11,8 @@
 <?import javafx.scene.text.Text?>
 
 <AnchorPane prefHeight="614.0" prefWidth="993.0" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.placeOrder.PlaceOrderFormController">
-     <children>
-         <Text layoutX="397.0" layoutY="67.0" styleClass="text-title" strokeType="OUTSIDE" strokeWidth="0.0" text="Place Order Form" wrappingWidth="198.65582275390625">
+    <children>
+        <Text layoutX="397.0" layoutY="67.0" styleClass="text-title" strokeType="OUTSIDE" strokeWidth="0.0" text="Place Order Form" wrappingWidth="198.65582275390625">
             <font>
                 <Font name="System Bold" size="24.0" />
             </font>
@@ -28,10 +28,10 @@
             </columns>
         </TableView>
         <Text layoutX="765.0" layoutY="91.0" styleClass="text-subtitle" strokeType="OUTSIDE" strokeWidth="0.0" text="Order Details">
-             <font>
-                 <Font size="18.0" />
-             </font>
-         </Text>
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Text>
         <Line endX="100.0" layoutX="827.0" layoutY="99.0" startX="-119.20001220703125" startY="7.62939453125E-6" />
         <TextField fx:id="txtCustomerID" layoutX="710.0" layoutY="152.0" onAction="#txtCustomerIdOnAction" prefHeight="26.0" prefWidth="88.0" promptText="Customer ID" />
         <TextField fx:id="txtName" layoutX="804.0" layoutY="152.0" prefHeight="26.0" prefWidth="126.0" promptText="Name" />
@@ -54,6 +54,6 @@
         <Button fx:id="btnPlaceOrder" layoutX="773.0" layoutY="496.0" mnemonicParsing="false" onAction="#btnPlaceOrderOnAction" prefHeight="26.0" prefWidth="105.0" styleClass="button-success" text="Place Order" />
         <Line endX="121.60003662109375" layoutX="813.0" layoutY="429.0" startX="-100.0" />
         <TextField fx:id="txtDiscount" layoutX="846.0" layoutY="353.0" prefHeight="26.0" prefWidth="81.0" promptText="Discount" />
-      <TextField fx:id="txtOrderId" layoutX="754.0" layoutY="112.0" prefHeight="26.0" prefWidth="126.0" promptText="Order ID" />
+        <TextField fx:id="txtOrderId" layoutX="754.0" layoutY="112.0" prefHeight="26.0" prefWidth="126.0" promptText="Order ID" />
     </children>
 </AnchorPane>
