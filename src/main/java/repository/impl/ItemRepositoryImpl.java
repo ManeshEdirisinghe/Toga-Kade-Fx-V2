@@ -44,6 +44,23 @@ public class ItemRepositoryImpl implements ItemRepository {
     }
 
     @Override
+    public void updateStock(String itemCode, Integer qty) {
+        try {
+            Connection connection = DBConnection.getInstance().getConnection();
+            String sql = "UPDATE item SET qtyOnHand = qtyOnHand - ? WHERE itemCode = ?";
+
+            PreparedStatement preparedStatement = connection.prepareStatement(sql);
+            preparedStatement.setInt(1, qty);
+            preparedStatement.setString(2, itemCode);
+
+            preparedStatement.executeUpdate();
+
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    @Override
     public void deleteItem(String itemCode) {
         try {
             Connection connection = DBConnection.getInstance().getConnection();
