@@ -17,5 +17,5 @@ public class OrderDetails {
 
     private Integer orderQty;
 
-    private Integer discount;
+    private Double discount;
 }

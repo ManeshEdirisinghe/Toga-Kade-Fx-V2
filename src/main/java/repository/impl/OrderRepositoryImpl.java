@@ -15,6 +15,7 @@ public class OrderRepositoryImpl implements OrderRepository {
         try {
             Connection connection = DBConnection.getInstance().getConnection();
             String sql = "INSERT INTO orders VALUES (?,?,?)";
+
             PreparedStatement preparedStatement = connection.prepareStatement(sql);
             preparedStatement.setObject(1, orders.getOrderID());
             preparedStatement.setObject(2, orders.getOrderDate());
